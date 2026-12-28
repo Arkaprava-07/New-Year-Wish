@@ -73,7 +73,7 @@ npm run preview
 
 ## 🌐 Live Website
 
-**Visit:** https://arkaprava-07.github.io/New-Year-Wish/
+**Visit:** https://new-year-wish-liart.vercel.app/
 
 ## 👨‍💻 Created By
 
