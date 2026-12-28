@@ -1,78 +1,44 @@
-# ✨ The Last Observatory — Welcome 2027
+# 🌌 New Year Wish - 2027
 
-<p align="center">
-  <strong>Explore • Plan • Achieve</strong>
-</p>
+A cinematic 3D New Year experience created to welcome **2027** with a journey through space, a rotating Earth, glowing stars, and inspiring wishes.
 
-<p align="center">
-  A journey through space to celebrate a new beginning.
-</p>
-
----
-
-## 🌌 About The Project
-
-**The Last Observatory** is an interactive, cinematic New Year greeting website created to welcome 2027 in a unique way.
-
-Inspired by the beauty of space and our planet, this experience combines a rotating 3D Earth, glowing stars, atmospheric lighting, animated typography and personalised New Year wishes.
-
-Visitors can enter their name, enjoy the visual experience with background music and share their New Year wishes with others.
+It is an interactive New Year greeting website designed to make the arrival of a new year feel memorable.
 
 ## ✨ Features
 
-- 🌍 **Interactive 3D Earth** — A beautifully animated planet with realistic textures and lighting.
-- ⭐ **Animated Starfield** — Glowing and blinking stars create a celestial atmosphere.
-- 🎆 **2027 Celebration** — Eye-catching animated year typography.
-- 👋 **Personalised Welcome** — Welcome visitors using their names.
-- 🎵 **Background Music** — Optional music experience with sound controls.
-- 💫 **Happy New Year Wishes** — Inspirational messages for a fresh beginning.
-- 🚀 **Smooth Animations** — Cinematic transitions and interactive visual effects.
-- 📱 **Responsive Design** — Designed for mobile and desktop screens.
-- 🔗 **Share Your Wish** — Share the New Year greeting with friends and family.
+- 🌍 **Interactive 3D Earth** — A rotating planet with a space-inspired atmosphere.
+- ⭐ **Animated Starfield** — Twinkling stars and celestial effects.
+- 🪙 **Golden 3D Typography** — A stunning metallic 2027 visual.
+- 🎆 **Cinematic Animations** — Smooth transitions and elegant visual effects.
+- 💫 **Personalized Welcome** — A greeting experience for visitors.
+- 💌 **Inspirational Wishes** — Positive messages for the year ahead.
+- 📱 **Responsive Design** — Designed for desktop and mobile devices.
+- 🔗 **Share Experience** — Share the New Year greeting with friends and family.
+- 🎵 **Background Music** — An optional musical experience.
 
-## 🛠️ Technologies Used
+## 🛠️ Built With
 
 - HTML5
 - CSS3
-- JavaScript (ES Modules)
+- JavaScript
 - Three.js
 - GSAP
 - Vite
 
-## 📁 Project Structure
-
-```text
-the-last-observatory/
-│
-├── public/
-│   ├── Alex_Warren_-_Ordinary_(mp3.pm).mp3
-│   ├── earthmap.png
-│   ├── scenery.png
-│   └── te.jpg
-│
-├── src/
-│   ├── main.js
-│   └── style.css
-│
-├── index.html
-├── package.json
-├── package-lock.json
-├── .gitignore
-└── README.md
-```
-
 ## 🚀 Run Locally
+
+Follow these steps to run the project on your computer.
 
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/the-last-observatory.git
+git clone https://github.com/Arkaprava-07/New-Year-Wish.git
 ```
 
-### 2. Enter the project directory
+### 2. Open the project folder
 
 ```bash
-cd the-last-observatory
+cd New-Year-Wish
 ```
 
 ### 3. Install dependencies
@@ -87,56 +53,42 @@ npm install
 npm run dev
 ```
 
-Open the local URL displayed in your terminal, usually:
+Open the local URL displayed in your terminal.
 
-```text
-http://localhost:5173
-```
+## 📦 Build for Production
 
-### 5. Create a production build
+To create an optimized production build:
 
 ```bash
 npm run build
 ```
 
-The production files will be generated inside the `dist` folder.
+The generated website files will be available inside the `dist` folder.
+
+To preview the production build locally:
+
+```bash
+npm run preview
+```
 
 ## 🌐 Live Website
 
-**Coming Soon**
+**Visit:** https://arkaprava-07.github.io/New-Year-Wish/
 
-[Visit The Last Observatory](https://YOUR_USERNAME.github.io/the-last-observatory/)
-
-## 🎯 Project Purpose
-
-This project is a creative celebration of a new beginning.
-
-As 2026 comes to an end and 2027 begins, this website represents new opportunities, fresh dreams, endless possibilities and the beauty of exploring the unknown.
-
-> "Another revolution around the Sun. Another chance to make your story extraordinary."
-
-## 🎨 Credits & Licensing
-
-This project may include third-party textures, music, images, fonts and other creative assets.
-
-Their respective creators and licences retain ownership of those assets. Please check the applicable licence before reusing or redistributing them.
-
-Original website code, design and creative content are © 2026–2027 Arkaprava, subject to the rights of third-party assets.
-
-## 👨‍🚀 Created By
+## 👨‍💻 Created By
 
 **Arkaprava**
 
-*Explore. Plan. Achieve.*
+A creative web experience made with passion, imagination, and code.
 
-A little journey through space to welcome a beautiful new beginning.
+## 📜 License
+
+This project is published for personal and educational purposes. Third-party libraries, textures, fonts, music, and other assets remain subject to their respective licenses.
 
 ---
 
 <p align="center">
-  ✨ <strong>HAPPY NEW YEAR 2027!</strong> ✨
-</p>
-
-<p align="center">
-  © 2026–2027 Arkaprava | All Rights Reserved
+  🌌 <b>Here's to new beginnings, bigger dreams, and endless possibilities.</b> ✨
+  <br>
+  <b>Happy New Year 2027!</b>
 </p>
