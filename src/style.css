@@ -1,0 +1,226 @@
+*{
+  padding: 0;
+  margin: 0;
+  overflow: hidden;
+}
+#webgl{
+  margin-left: 20%;
+  margin-top: 5%;
+  border-radius: 10px;
+}
+body{
+  background-color: rgb(11, 24, 61);
+  height: 100vh;
+  width: 100vw;
+}
+.popup{
+  position: absolute;
+  width: auto;
+  height: auto;
+  border: 1px solid rgb(248, 246, 246);
+  color: white;
+  font-size: 28px;
+  margin-top: 50%;
+  padding: 20px;
+  font-family: "Rationale", sans-serif;
+}
+.popup input{
+  width: 90%;
+  padding: 8px;
+  margin-bottom: 10px;
+  font-size: 20px;
+}
+#musicon{
+  padding: 9px;
+  margin-top: 10px;
+  border: none;
+  border-radius: 5px;
+  font-family: "Syne Mono", monospace;
+  background-color: rgb(0, 195, 255);
+  font-size: 15px;
+}
+#musicof{
+  padding: 7px;
+  border: none;
+  font-family: "Syne Mono", monospace;
+  border-radius: 5px;
+  margin-top: 10px;
+  background-color: gray;
+}
+.earthq {
+  font-family: "Oregano", cursive;
+  color: white;
+  text-align: center;
+  font-size: 20px;
+  margin-top: 3px;
+}
+.demo2{
+  text-align: center;
+  font-family: "Rationale", sans-serif;
+  font-size: 47px;
+  color: rgb(0, 132, 255);
+  margin-top: 10px;
+  font-weight: bold;
+}
+.y{
+  font-size: 60px;
+  text-align: center;
+  font-weight: 800;
+  font-family: "Rubik Pixels", system-ui;
+  color: transparent;
+  background: linear-gradient(to right, white, rgb(0, 174, 255));
+  -webkit-background-clip: text;
+}
+.bu{
+  text-align: center;
+  font-size: 20px;
+  font-family: "Rationale", sans-serif;
+  color: white;
+  margin-bottom: 10px;
+}
+.enter{
+  width: 90%;
+  height: 45px;
+  margin-top: 5px;
+  padding: 10px;
+  border-radius: 5px;
+  margin-left: 5%;
+  font-size: 20px;
+  border-radius: 40px;
+  font-family: "Syne Mono", monospace;
+  font-weight: bold;
+  border: none;
+  box-shadow: inset -5px -5px 0px rgb(2, 255, 107);
+  color: rgb(5, 131, 5);
+}
+#point{
+  position: absolute;
+  left: 45vw;
+  top: 78vh;
+  color: rgb(255, 212, 59);
+  font-size: 40px;
+}
+#click{
+  margin-left: 55%;
+  color: white;
+  margin-top: 5%
+}
+footer{
+  width: 100%;
+  position: fixed;
+  text-align: center;
+  color: white;
+  bottom: 0vh;
+  font-size: 10px;
+}
+.intro{
+  display: none;
+}
+.main{
+  position: relative;
+  display: none;
+  height: 100vh;
+}
+.star{
+  background-color: rgb(253, 238, 151);
+  border-radius: 50%;
+  position: absolute;
+  border: none;
+  animation: move ease-in-out infinite;
+  z-index: 0;
+}
+@keyframes move {
+  0%{
+    opacity: 0.2;
+    scale: calc(0.1);
+  }
+  100%{
+    opacity: 0.9;
+    scale: calc(1);
+  }
+}
+.year{
+  color: transparent;
+  background-image: url("./scenery.png");
+  background-position: center;
+  background-clip: border-box;
+  -webkit-background-clip: text;
+  position: absolute;
+  z-index: 4;
+  font-size: 75px;
+  top: 9vh;
+  left: 10vw;
+  font-family: "Sixtyfour", sans-serif;
+}
+#no{
+  color: transparent;
+  background-image: url("./scenery.png");
+  background-position: center;
+  -webkit-background-clip: text;
+  display: inline-block;
+}
+.wel{
+  color: rgba(255, 255, 255, 0.726);
+  position: absolute;
+  z-index: 4;
+  font-size: 60px;
+  top: 1vh;
+  left: 13vw;
+  font-family: "Felipa", serif;
+  text-shadow: 0px 5px 7px rgb(255, 230, 0);
+  font-weight: bold;
+}
+.nam{
+  color: #FFE17A;
+  position: absolute;
+  z-index: 4;
+  font-size: 55px;
+  top: 18vh;
+  left: 15vw;
+  font-family: "Jim Nightshade", cursive;
+  font-weight: 700;
+  text-shadow: 0px 5px 7px rgba(6, 238, 18, 0.904);
+}
+.wish{
+  position: absolute;
+  z-index: 4;
+  top: 52vh;
+  font-size: 65px;
+  padding-left: 6px;
+  padding-right: 6px;
+  color: rgb(245, 213, 138);
+  font-family: 'Great Vibes', cursive;
+  font-weight: 700;
+  text-shadow:
+    0 0 5px rgb(255, 157, 0),
+    0 0 15px rgba(236, 168, 7, 0.45);
+  left: 50%;
+  transform: translateX(-50%);
+  width: 95%;
+  text-align: center;
+}
+.quotes{
+  position: absolute;
+  z-index: 4;
+  top: 74vh;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 95%;
+  text-align: center;
+  font-size: 15px;
+  color: rgb(32, 228, 14);
+  font-family: "Short Stack", cursive;
+}
+.share2{
+  top: 84vh;
+  left: 15vw;
+  padding: 1% 5%;
+  position: absolute; 
+  z-index: 4;
+  background-color: transparent;
+  border: 2px solid rgb(241, 218, 5);
+  border-radius: 30px;
+  color: white;
+  font-family: "Rationale", sans-serif;
+  font-size: 30px;
+}
