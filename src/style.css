@@ -141,7 +141,7 @@ footer{
 }
 .year{
   color: transparent;
-  background-image: url("./scenery.png");
+  background-image: url("/scenery.png");
   background-position: center;
   background-clip: border-box;
   -webkit-background-clip: text;
@@ -154,7 +154,7 @@ footer{
 }
 #no{
   color: transparent;
-  background-image: url("./scenery.png");
+  background-image: url("/scenery.png");
   background-position: center;
   -webkit-background-clip: text;
   display: inline-block;
