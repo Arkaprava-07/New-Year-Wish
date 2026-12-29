@@ -10,16 +10,97 @@ const musicon = document.querySelector("#musicon")
 const musicof = document.querySelector("#musicof")
 const popup = document.querySelector(".popup")
 const name = document.querySelector("#name")
+const demo2 = document.querySelector(".demo2")
+const bu = document.querySelector(".bu")
+const blastm = document.querySelector("#blastmusic")
 const width = window.innerWidth * 0.6
 const height = window.innerHeight * 0.3
 const timer = new THREE.Timer()
+
+//     =======================FOR TRACKING PURPOSE ONLY(USES INSIDE 3 FUNCTION)==========================
+
+function dwrite(content, pdemo2, dm){
+  if(dm<pdemo2.length){
+    content.textContent += pdemo2[dm]
+    dm++
+    setTimeout(()=>dwrite(content, pdemo2, dm), 50)
+  }
+}
+
+function gsapanimation(){
+  gsap.from(".earthq",{
+    y: -40,
+    opacity: 0,
+    duration: 1.5
+  }) 
+  const demo2q = "A new journey begins here..."
+  demo2.textContent = ""
+  let d = 0
+  dwrite(demo2, demo2q, d)
+
+  gsap.from(".y", {
+    opacity: 0,
+    duration: 1,
+    delay: 1.5,
+    scale: 0.5,
+    onComplete: ()=>{
+      const buq = "Another journey around the Sun. Another opportunity to dream, grow, explore and make life beautiful."
+      bu.textContent = ""
+      let b = 0
+      dwrite(bu, buq, b)
+    }
+  })
+
+  gsap.from(".enter", {
+    y: 20,
+    opacity: 0,
+    delay: 7,
+    duration: 1.5,
+    ease: "power2.out"
+  })
+
+  gsap.to(".enter", {
+    boxShadow: "inset 5px 5px 0px rgb(2, 255, 107)", 
+    color: "rgb(7, 117, 241)",
+    repeat: -1,
+    duration: 1,
+    yoyo: true,
+    ease: "circ.Out"
+  })
+  gsap.from("#point", {
+    opacity: 0,
+    delay: 8,
+    ease: "power2.out"
+  })
+  gsap.to("#point", {
+    y: "7vh",
+    repeat: -1,
+    yoyo: true
+  })
+  gsap.from("#click", {
+    opacity: 0,
+    delay: 8,
+    ease: "power2.out"
+  })
+  gsap.to("#click", {
+    color: "red",
+    fontSize: "20px",
+    repeat: -1,
+    yoyo: true,
+    ease: "circ.inOut"
+  })
+}
+
+//   ===========================
 
 musicon.addEventListener("click", ()=>{
   if(name&&name.value.trim()!=""){
     introm.currentTime = 107
     introm.play()
+    introm.volume = 0.15
     popup.style.display = "none"
     intro.style.display = "block"
+    gsapanimation()
   }
   else{
     alert("Please enter your name!")
@@ -30,6 +111,7 @@ musicof.addEventListener("click", ()=>{
   if(name&&name.value.trim()!=""){
     popup.style.display = "none"
     intro.style.display = "block"
+    gsapanimation()
   }
   else{
     alert("Please enter your name!")
@@ -79,27 +161,6 @@ function animation(){
 }
 animation()
 
-gsap.to(".enter", {
-  boxShadow: "inset 5px 5px 0px rgb(2, 255, 107)", 
-  color: "rgb(7, 117, 241)",
-  repeat: -1,
-  duration: 1,
-  yoyo: true,
-  ease: "circ.Out"
-})
-gsap.to("#point", {
-  y: "7vh",
-  repeat: -1,
-  yoyo: true
-})
-gsap.to("#click", {
-  color: "red",
-  fontSize: "20px",
-  repeat: -1,
-  yoyo: true,
-  ease: "circ.inOut"
-})
-
 enter.addEventListener("click", ()=>{
   intro.style.display = "none" 
   main.style.display = "block"
@@ -114,9 +175,10 @@ enter.addEventListener("click", ()=>{
         {opacity: 0, y: 70},
         {opacity: 1, y: 10, duration: 3}
       )
-      // launchFireworks()
     }
   })
+
+  launchFireworks(25, 53, 0)
 
   const wel = document.createElement("div")
   wel.classList.add("wel")
@@ -135,17 +197,24 @@ enter.addEventListener("click", ()=>{
 
   const nam = document.createElement("div")
   nam.classList.add("nam")
-  let n = "USER!"
-  if(name&&name.value.trim()!="") n = name.value + "!"
-  let j = 0
-  function writen(){
-    if(j<n.length){
-      nam.innerHTML += n[j]
-      j++
-      setTimeout(writen, 300)
+  gsap.from(".nam", {
+    opacity: 0,
+    delay: 1.5,
+    duration: 1.5,
+    onComplete: ()=>{
+      let n = "USER!"
+      if(name&&name.value.trim()!="") n = name.value + "!"
+      let j = 0
+      function writen(){
+        if(j<n.length){
+          nam.innerHTML += n[j]
+          j++
+          setTimeout(writen, 300)
+        }
+      }
+      writen()
     }
-  }
-  writen()
+  })
 
   main.appendChild(nam)
 
@@ -154,7 +223,7 @@ enter.addEventListener("click", ()=>{
     opacity: 0,
     rotation: 360,
     ease: "elastic.inOut",
-    delay: 1.5,
+    delay: 3,
     duration: 2,
     onComplete: ()=>{
       const quotes = document.querySelector(".quotes")
@@ -210,6 +279,8 @@ for(let i=0; i<180; i++){
   main.appendChild(star)
 }
 
+//    SHARE LINK
+
 const share2 = document.querySelector(".share2")
 share2.addEventListener("click", async () => {
   const senderName = name.value.trim() 
@@ -237,34 +308,36 @@ share2.addEventListener("click", async () => {
   }
 })
 
-// function launchFireworks() {
-//   const duration = 4 * 1000 // 4 seconds of fireworks
-//   const end = Date.now() + duration
+//    BLAST HERE
 
-//   const interval = setInterval(() => {
-//     if (Date.now() > end) {
-//       return clearInterval(interval)
-//     }
+function launchFireworks(l, t, m) {
+  for (let i = 0; i < 100; i++) {
+    const blast = document.createElement("div")
+    blast.classList.add("blast")
+    blast.style.top = `${t}vh`
+    blast.style.left = `${l}vw`
+    main.appendChild(blast)
+    const angle = Math.random() * Math.PI * 2
+    const distance = gsap.utils.random(50, 200)
+    blastm.volume = 1
+    setTimeout(()=>blastm.play(), 2800)
 
-//     // Left-side burst
-//     confetti({
-//       particleCount: 45,
-//       angle: 60,
-//       spread: 70,
-//       origin: { x: 0.1, y: 0.6 },
-//       colors: ['#ffe17a', '#00aeff', '#00ff44', '#ff0055', '#ffffff']
-//     })
-
-//     // Right-side burst
-//     confetti({
-//       particleCount: 45,
-//       angle: 120,
-//       spread: 70,
-//       origin: { x: 0.9, y: 0.6 },
-//       colors: ['#ffe17a', '#00aeff', '#00ff44', '#ff0055', '#ffffff']
-//     })
-//   }, 400) // Fires a new burst every 0.4s
-// }
+    gsap.fromTo(blast, { opacity: 1}, { 
+      x: Math.cos(angle) * distance,
+      y: Math.sin(angle) * distance,
+      scale: gsap.utils.random(0.4, 1.5),
+      opacity: 0,
+      delay: 3,
+      duration: 2,
+      duration: gsap.utils.random(1, 2),
+      ease: "power2.out",
+      immediateRender: false,
+      onComplete: () => blast.remove()
+    });
+  } 
+  m++
+  if(m<3) setTimeout(()=>launchFireworks(l+15, t-10, m), 1000)
+}
 
 //     SCENE MAKES HERE
 

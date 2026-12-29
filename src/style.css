@@ -103,7 +103,7 @@ body{
 #click{
   margin-left: 55%;
   color: white;
-  margin-top: 5%
+  margin-top: 5%;
 }
 footer{
   width: 100%;
@@ -148,7 +148,7 @@ footer{
   position: absolute;
   z-index: 4;
   font-size: 75px;
-  top: 9vh;
+  top: 8vh;
   left: 10vw;
   font-family: "Sixtyfour", sans-serif;
 }
@@ -164,7 +164,7 @@ footer{
   position: absolute;
   z-index: 4;
   font-size: 60px;
-  top: 1vh;
+  top: 1px;
   left: 13vw;
   font-family: "Felipa", serif;
   text-shadow: 0px 5px 7px rgb(255, 230, 0);
@@ -175,8 +175,8 @@ footer{
   position: absolute;
   z-index: 4;
   font-size: 55px;
-  top: 18vh;
-  left: 15vw;
+  top: 17vh;
+  left: 20vw;
   font-family: "Jim Nightshade", cursive;
   font-weight: 700;
   text-shadow: 0px 5px 7px rgba(6, 238, 18, 0.904);
@@ -184,7 +184,7 @@ footer{
 .wish{
   position: absolute;
   z-index: 4;
-  top: 52vh;
+  top: 51vh;
   font-size: 65px;
   padding-left: 6px;
   padding-right: 6px;
@@ -202,7 +202,7 @@ footer{
 .quotes{
   position: absolute;
   z-index: 4;
-  top: 74vh;
+  top: 73vh;
   left: 50%;
   transform: translateX(-50%);
   width: 95%;
@@ -212,7 +212,7 @@ footer{
   font-family: "Short Stack", cursive;
 }
 .share2{
-  top: 84vh;
+  top: 83.5vh;
   left: 15vw;
   padding: 1% 5%;
   position: absolute; 
@@ -223,4 +223,13 @@ footer{
   color: white;
   font-family: "Rationale", sans-serif;
   font-size: 30px;
+}
+.blast{
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background-color: rgb(208, 255, 0);
+  position: absolute;
+  z-index: 4;
+  opacity: 0;
 }
