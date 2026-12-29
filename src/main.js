@@ -17,8 +17,6 @@ const width = window.innerWidth * 0.6
 const height = window.innerHeight * 0.3
 const timer = new THREE.Timer()
 
-//     =======================FOR TRACKING PURPOSE ONLY(USES INSIDE 3 FUNCTION)==========================
-
 function dwrite(content, pdemo2, dm){
   if(dm<pdemo2.length){
     content.textContent += pdemo2[dm]
